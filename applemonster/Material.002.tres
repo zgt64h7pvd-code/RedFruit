@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://d05ihmkppxf6w"]
+
+[ext_resource type="Texture2D" uid="uid://df1wixhhoq40w" path="res://tmp_kuki.png" id="1_4slw0"]
+
+[resource]
+resource_name = "Material.002"
+cull_mode = 2
+albedo_texture = ExtResource("1_4slw0")
+roughness = 0.7

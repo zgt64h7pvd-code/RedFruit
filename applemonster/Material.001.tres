@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://021i3itjet2q"]
+
+[ext_resource type="Texture2D" uid="uid://cs8ool8e4t2vm" path="res://tmp_apple_color.png" id="1_30mf6"]
+
+[resource]
+resource_name = "Material.001"
+cull_mode = 2
+albedo_texture = ExtResource("1_30mf6")
+roughness = 0.1

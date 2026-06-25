@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://b4j64ycy2228o"]
+
+[ext_resource type="Script" uid="uid://b3i17nngk0l5g" path="res://true_end.gd" id="1_r8wji"]
+[ext_resource type="Texture2D" uid="uid://bb358fem287mg" path="res://true_end.png.png" id="2_3eeld"]
+
+[node name="Control" type="Control" unique_id=985519741]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = -66.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_r8wji")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=441795923]
+layout_mode = 0
+offset_left = -49.0
+offset_top = -132.0
+offset_right = 1278.0
+offset_bottom = 892.0
+texture = ExtResource("2_3eeld")
+
+[node name="Label" type="Label" parent="." unique_id=2145013677]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.062000003
+anchor_top = 0.799
+anchor_right = 0.96500003
+anchor_bottom = 1.08
+offset_left = -0.4240036
+offset_top = 26.34198
+offset_right = 0.3199463
+offset_bottom = -0.2000122
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 48
+text = "友達：おーっす！テストどうだった？
+"
+horizontal_alignment = 1
+vertical_alignment = 1

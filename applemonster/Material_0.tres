@@ -1,0 +1,17 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://tt16wrgh87h3"]
+
+[ext_resource type="Texture2D" uid="uid://qgumwpt5p653" path="res://tmp_Image_0.jpg" id="1_787n7"]
+[ext_resource type="Texture2D" uid="uid://ddh3d25g47xtc" path="res://tmp_Image_1.jpg" id="2_jebrc"]
+[ext_resource type="Texture2D" uid="uid://cpu3ngy07gvul" path="res://tmp_Image_2.jpg" id="3_xmwoj"]
+
+[resource]
+resource_name = "Material_0"
+cull_mode = 2
+albedo_texture = ExtResource("1_787n7")
+metallic = 1.0
+metallic_texture = ExtResource("2_jebrc")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2_jebrc")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3_xmwoj")

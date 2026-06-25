@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://mrstcssibwob"]
+
+[ext_resource type="Texture2D" uid="uid://u16p6hk6cecf" path="res://tmp_kousai.png" id="1_w87ph"]
+
+[resource]
+resource_name = "kousai"
+cull_mode = 2
+albedo_texture = ExtResource("1_w87ph")
+roughness = 0.5

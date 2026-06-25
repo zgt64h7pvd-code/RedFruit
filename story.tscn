@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://dhs2chcx8xwg7"]
+
+[ext_resource type="Script" uid="uid://ciyxvywklrd0n" path="res://story.gd" id="1_76aiv"]
+[ext_resource type="Texture2D" uid="uid://mlmrpsejukdr" path="res://部屋の画像.jpg" id="2_27gb3"]
+
+[node name="Control" type="Control" unique_id=2075944617]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_76aiv")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1392770078]
+layout_mode = 0
+offset_left = -13.0
+offset_top = -10.0
+offset_right = 1163.0
+offset_bottom = 668.0
+texture = ExtResource("2_27gb3")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1208297895]
+layout_mode = 0
+offset_left = -7.0
+offset_top = 451.0
+offset_right = 1161.0
+offset_bottom = 655.0
+color = Color(0, 0, 0, 0.40392157)
+
+[node name="Label" type="Label" parent="." unique_id=280490373]
+layout_mode = 0
+offset_left = 308.0
+offset_top = 499.0
+offset_right = 897.0
+offset_bottom = 593.0
+theme_override_font_sizes/font_size = 32
+text = "あ、いっけね"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="FadeRect" type="ColorRect" parent="." unique_id=523503875]
+layout_mode = 0
+offset_left = -26.0
+offset_top = -13.0
+offset_right = 1158.0
+offset_bottom = 675.0
+color = Color(0, 0, 0, 0)
